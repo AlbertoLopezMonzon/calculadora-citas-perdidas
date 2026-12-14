@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculadora gratuita para estimar, con tus propias cifras, cuántas citas e ingresos pueden quedar en riesgo por consultas sin atender.">
+  <title>Calculadora de citas perdidas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="hero">
+      <p class="etiqueta">Herramienta gratuita · Sin registro</p>
+      <h1>Calculadora de citas perdidas</h1>
+      <p class="subtitulo">Pon tus cifras y mira cuántas citas podrían estar escapándose por consultas que nadie atiende a tiempo.</p>
+    </header>
+
+    <section class="tarjeta" aria-labelledby="titulo-calculo">
+      <h2 id="titulo-calculo">Tus cifras</h2>
+      <form id="formulario" novalidate>
+        <div class="campo">
+          <label for="consultas">Consultas por semana sin atender</label>
+          <input id="consultas" name="consultas" type="text" inputmode="decimal" autocomplete="off" value="6" aria-describedby="ayuda-consultas error-consultas">
+          <p class="ayuda" id="ayuda-consultas">Llamadas o mensajes que quedan sin respuesta o se responden demasiado tarde.</p>
+          <p class="error" id="error-consultas" role="alert" hidden></p>
+        </div>
+
+        <div class="campo">
+          <label for="porcentaje">¿Qué porcentaje acaba en cita? (%)</label>
+          <input id="porcentaje" name="porcentaje" type="text" inputmode="decimal" autocomplete="off" value="40" aria-describedby="ayuda-porcentaje error-porcentaje">
+          <p class="ayuda" id="ayuda-porcentaje">De cada 100 consultas atendidas, cuántas se convierten en cita.</p>
+          <p class="error" id="error-porcentaje" role="alert" hidden></p>
+        </div>
+
+        <div class="campo">
+          <label for="precio-medio">Precio medio de una cita (€)</label>
+          <input id="precio-medio" name="precio-medio" type="text" inputmode="decimal" autocomplete="off" value="45" aria-describedby="error-precio-medio">
+          <p class="error" id="error-precio-medio" role="alert" hidden></p>
+        </div>
+
+        <div class="campo">
+          <label for="precio-plan">Precio del plan a comparar (€)</label>
+          <input id="precio-plan" name="precio-plan" type="text" inputmode="decimal" autocomplete="off" value="39" aria-describedby="ayuda-plan error-precio-plan">
+          <p class="ayuda" id="ayuda-plan">Sirve para ver cuántas citas harían falta para cubrir ese importe.</p>
+          <p class="error" id="error-precio-plan" role="alert" hidden></p>
+        </div>
+      </form>
+
+      <div class="ejemplos" aria-label="Ejemplos rápidos">
+        <span>Probar un ejemplo:</span>
+        <button type="button" data-ejemplo="prudente">Prudente</button>
+        <button type="button" data-ejemplo="medio">Medio</button>
+        <button type="button" data-ejemplo="alto">Alto</button>
+      </div>
+    </section>
+
+    <section class="resultados" aria-labelledby="titulo-resultados" aria-live="polite">
+      <h2 id="titulo-resultados">Resultado con tus cifras</h2>
+      <div class="rejilla">
+        <article class="resultado destacado">
+          <p class="resultado-etiqueta">Citas perdidas al mes</p>
+          <p class="resultado-valor" id="citas-mes">—</p>
+        </article>
+        <article class="resultado">
+          <p class="resultado-etiqueta">Ingreso en riesgo al mes</p>
+          <p class="resultado-valor" id="ingreso-mes">—</p>
+        </article>
+        <article class="resultado">
+          <p class="resultado-etiqueta">Ingreso en riesgo al año</p>
+          <p class="resultado-valor" id="ingreso-anio">—</p>
+        </article>
+        <article class="resultado">
+          <p class="resultado-etiqueta">Citas para cubrir el plan</p>
+          <p class="resultado-valor" id="citas-plan">—</p>
+          <p class="resultado-nota" id="nota-plan"></p>
+        </article>
+      </div>
+      <p class="aviso"><strong>Importante:</strong> esto es una cuenta sencilla con las cifras que tú introduces. No es una previsión, no mide tu negocio y no promete recuperar citas ni ingresos.</p>
+      <details>
+        <summary>¿Cómo se calcula?</summary>
+        <p>Citas perdidas al mes = consultas semanales sin atender × (52 ÷ 12) × porcentaje que acaba en cita. El ingreso en riesgo es ese número de citas multiplicado por tu precio medio.</p>
+      </details>
+    </section>
+
+    <section class="cta">
+      <h2>¿Y si las consultas no se quedaran esperando?</h2>
+      <p>Mira una demo ficticia de reservas y respuestas por WhatsApp para negocios con cita.</p>
+      <a href="https://albertolopezmonzon.github.io/reservas-whatsapp/">Ver la demo de reservas</a>
+    </section>
+
+    <footer>
+      <p>Todo se calcula en tu navegador: no se envían ni se guardan datos.</p>
+    </footer>
+  </main>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

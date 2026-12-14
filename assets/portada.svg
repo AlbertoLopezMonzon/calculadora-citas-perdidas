@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Calculadora de citas perdidas</title>
+  <desc id="descripcion">Calculadora gratuita para estimar citas e ingresos en riesgo con tus propias cifras.</desc>
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="0.58" stop-color="#155e75"/>
+      <stop offset="1" stop-color="#17233b"/>
+    </linearGradient>
+    <linearGradient id="tarjeta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="#ecfeff" stop-opacity="0.94"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#fondo)"/>
+  <circle cx="1120" cy="70" r="190" fill="#2dd4bf" opacity="0.20"/>
+  <circle cx="90" cy="590" r="230" fill="#38bdf8" opacity="0.16"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="72" y="72" width="300" height="46" rx="23" fill="#ccfbf1"/>
+    <text x="222" y="102" text-anchor="middle" font-size="24" font-weight="700" fill="#115e59">GRATIS · SIN REGISTRO</text>
+    <text x="72" y="205" font-size="76" font-weight="850" fill="#ffffff">Calculadora de</text>
+    <text x="72" y="292" font-size="76" font-weight="850" fill="#ffffff">citas perdidas</text>
+    <text x="76" y="360" font-size="30" fill="#dbeafe">Haz la cuenta con tus cifras.</text>
+    <text x="76" y="405" font-size="30" fill="#dbeafe">Sin promesas: solo números claros.</text>
+    <g>
+      <rect x="760" y="112" width="420" height="416" rx="34" fill="url(#tarjeta)"/>
+      <text x="812" y="184" font-size="27" font-weight="750" fill="#5b6b82">Citas perdidas / mes</text>
+      <text x="812" y="262" font-size="86" font-weight="850" fill="#0f766e">10,4</text>
+      <rect x="812" y="302" width="316" height="2" fill="#d9e2ef"/>
+      <text x="812" y="360" font-size="25" fill="#5b6b82">Ingreso en riesgo / mes</text>
+      <text x="812" y="414" font-size="48" font-weight="850" fill="#17233b">468,00 €</text>
+      <rect x="812" y="452" width="316" height="44" rx="22" fill="#fffbeb"/>
+      <text x="970" y="482" text-anchor="middle" font-size="21" font-weight="700" fill="#92400e">Ejemplo con cifras ficticias</text>
+    </g>
+  </g>
+</svg>
